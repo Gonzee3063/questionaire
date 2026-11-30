@@ -1,0 +1,442 @@
+[
+    {
+        "questionNumber": 1,
+        "question": "In Need for Speed: Most Wanted (2005), what is the name of the fictional city where the game takes place?",
+        "options": [
+            "Bayview",
+            "Rockport City",
+            "Olympic City",
+            "Palmont City"
+        ],
+        "answer": "Rockport City"
+    },
+    {
+        "questionNumber": 2,
+        "question": "Who is the #1 Blacklist racer in Need for Speed: Most Wanted (2005)?",
+        "options": [
+            "Bull (Toru Sato)",
+            "Ronnie (Ronald McCrea)",
+            "Razor (Clarence Callahan)",
+            "JV (Joe Vega)"
+        ],
+        "answer": "Razor (Clarence Callahan)"
+    },
+    {
+        "questionNumber": 3,
+        "question": "Which iconic car is stolen from the player at the start of NFS Most Wanted (2005) and won back at the end?",
+        "options": [
+            "Nissan Skyline GT-R (R34)",
+            "BMW M3 GTR (E46)",
+            "Mazda RX-7",
+            "Lamborghini Gallardo"
+        ],
+        "answer": "BMW M3 GTR (E46)"
+    },
+    {
+        "questionNumber": 4,
+        "question": "What is the name of the aggressive police sergeant who hunts the player throughout NFS Most Wanted (2005)?",
+        "options": [
+            "Sergeant Cross",
+            "Officer Mercer",
+            "Lieutenant Shaw",
+            "Captain Frank"
+        ],
+        "answer": "Sergeant Cross"
+    },
+    {
+        "questionNumber": 5,
+        "question": "How many racers make up the Blacklist in Need for Speed: Most Wanted (2005)?",
+        "options": [
+            "10",
+            "12",
+            "15",
+            "20"
+        ],
+        "answer": "15"
+    },
+    {
+        "questionNumber": 6,
+        "question": "What is the highest police Heat Level achievable in NFS Most Wanted (2005) during the final pursuit?",
+        "options": [
+            "Heat Level 5",
+            "Heat Level 6",
+            "Heat Level 7",
+            "Heat Level 10"
+        ],
+        "answer": "Heat Level 6"
+    },
+    {
+        "questionNumber": 7,
+        "question": "Which feature in NFS Most Wanted (2005) slows down time to help take sharp corners or dodge roadblocks?",
+        "options": [
+            "Nitrous Boost",
+            "Speedbreaker",
+            "Bullet Time",
+            "Drift Assist"
+        ],
+        "answer": "Speedbreaker"
+    },
+    {
+        "questionNumber": 8,
+        "question": "What are the destructive environmental structures marked with red triangles on the mini-map called?",
+        "options": [
+            "Trap Zones",
+            "Pursuit Breakers",
+            "Takedown Points",
+            "Road Hazards"
+        ],
+        "answer": "Pursuit Breakers"
+    },
+    {
+        "questionNumber": 9,
+        "question": "In NFS Most Wanted (2005), what is the #15 Blacklist rival's name and car?",
+        "options": [
+            "Sonny — Volkswagen Golf GTI",
+            "Taz — Lexus IS 300",
+            "Vic — Toyota Supra",
+            "Izzy — Mazda RX-8"
+        ],
+        "answer": "Sonny — Volkswagen Golf GTI"
+    },
+    {
+        "questionNumber": 10,
+        "question": "Which studio developed the 2012 reboot of Need for Speed: Most Wanted?",
+        "options": [
+            "EA Black Box",
+            "Criterion Games",
+            "Ghost Games",
+            "Slightly Mad Studios"
+        ],
+        "answer": "Criterion Games"
+    },
+    {
+        "questionNumber": 11,
+        "question": "What is the setting of Need for Speed: Most Wanted (2012)?",
+        "options": [
+            "Ventura Bay",
+            "Redview County",
+            "Fairhaven City",
+            "Seacrest County"
+        ],
+        "answer": "Fairhaven City"
+    },
+    {
+        "questionNumber": 12,
+        "question": "How do players unlock most cars in Need for Speed: Most Wanted (2012)?",
+        "options": [
+            "Buying them at car lots with cash",
+            "Finding Jack Spots parked around the city",
+            "Winning pink slips from bosses",
+            "Completing drift trials"
+        ],
+        "answer": "Finding Jack Spots parked around the city"
+    },
+    {
+        "questionNumber": 13,
+        "question": "In NFS Most Wanted (2005), how do you escape a pursuit once you evade the police line of sight?",
+        "options": [
+            "Drive into a Pay 'n' Spray garage",
+            "Fill the Cooldown bar by hiding in designated Hiding Spots",
+            "Cross the state border bridge",
+            "Switch cars at a safehouse"
+        ],
+        "answer": "Fill the Cooldown bar by hiding in designated Hiding Spots"
+    },
+    {
+        "questionNumber": 14,
+        "question": "Who is the female ally who helps the player navigate the Blacklist in NFS Most Wanted (2005)?",
+        "options": [
+            "Rachel Teller",
+            "Mia Townsend",
+            "Nikki",
+            "Samantha"
+        ],
+        "answer": "Mia Townsend"
+    },
+    {
+        "questionNumber": 15,
+        "question": "What shocking twist is revealed about Mia Townsend at the end of NFS Most Wanted (2005)?",
+        "options": [
+            "She is Razor's sister",
+            "She is an undercover police officer",
+            "She stole the BMW M3 GTR first",
+            "She is the true #1 Blacklist racer"
+        ],
+        "answer": "She is an undercover police officer"
+    },
+    {
+        "questionNumber": 16,
+        "question": "How does the player finally escape Rockport City at the very end of NFS Most Wanted (2005)?",
+        "options": [
+            "Boarding a cargo ship",
+            "Jumping over an unfinished bridge gap",
+            "Driving through an underground tunnel",
+            "Taking a helicopter"
+        ],
+        "answer": "Jumping over an unfinished bridge gap"
+    },
+    {
+        "questionNumber": 17,
+        "question": "Which Blacklist #2 racer drives a black Mercedes-Benz SLR McLaren?",
+        "options": [
+            "Ronnie",
+            "Bull (Toru Sato)",
+            "Earl",
+            "Webster"
+        ],
+        "answer": "Bull (Toru Sato)"
+    },
+    {
+        "questionNumber": 18,
+        "question": "Which Blacklist #3 racer drives a yellow Aston Martin DB9?",
+        "options": [
+            "Baron",
+            "Ronnie (Ronald McCrea)",
+            "Ming",
+            "Kaze"
+        ],
+        "answer": "Ronnie (Ronald McCrea)"
+    },
+    {
+        "questionNumber": 19,
+        "question": "What are the three requirements needed to challenge a Blacklist rival in NFS Most Wanted (2005)?",
+        "options": [
+            "Cash, Car Rating, and Drift Points",
+            "Race Wins, Milestones, and Bounty",
+            "Police Takedowns, Speed Traps, and Lap Records",
+            "Pink Slips, Reputation, and Heat Level"
+        ],
+        "answer": "Race Wins, Milestones, and Bounty"
+    },
+    {
+        "questionNumber": 20,
+        "question": "Which race mode in NFS Most Wanted (2005) requires players to hit the highest combined speed across multiple radar cameras?",
+        "options": [
+            "Drag",
+            "Speedtrap",
+            "Tollbooth",
+            "Sprint"
+        ],
+        "answer": "Speedtrap"
+    },
+    {
+        "questionNumber": 21,
+        "question": "Which race mode in NFS Most Wanted (2005) is a solo time trial against the clock through checkpoints?",
+        "options": [
+            "Circuit",
+            "Tollbooth",
+            "Knockout",
+            "Radar Run"
+        ],
+        "answer": "Tollbooth"
+    },
+    {
+        "questionNumber": 22,
+        "question": "What happens if your tires run over a police spike strip during a pursuit in NFS Most Wanted (2005)?",
+        "options": [
+            "Your car explodes instantly",
+            "Your tires deflate, drastically reducing speed and steering control",
+            "Your nitrous tank drains",
+            "You automatically get busted"
+        ],
+        "answer": "Your tires deflate, drastically reducing speed and steering control"
+    },
+    {
+        "questionNumber": 23,
+        "question": "Which heavy police SUVs attempt to ram the player head-on starting at Heat Level 4 in NFS Most Wanted (2005)?",
+        "options": [
+            "Civic Cruisers",
+            "Rhino SUVs",
+            "Federal Interceptors",
+            "SWAT Vans"
+        ],
+        "answer": "Rhino SUVs"
+    },
+    {
+        "questionNumber": 24,
+        "question": "Which black-and-white Corvette C6 police cruisers appear at Heat Level 5 in NFS Most Wanted (2005)?",
+        "options": [
+            "State Pursuit Units",
+            "Federal Pursuit Vehicles",
+            "Undercover Civics",
+            "Heavy Rhinos"
+        ],
+        "answer": "Federal Pursuit Vehicles"
+    },
+    {
+        "questionNumber": 25,
+        "question": "What is the name of the custom-painted Corvette C6.R driven by Sergeant Cross?",
+        "options": [
+            "The Interceptor",
+            "Cross's Corvette (Heat Level 6 / Special Unit)",
+            "The Enforcer",
+            "Rockport One"
+        ],
+        "answer": "Cross's Corvette (Heat Level 6 / Special Unit)"
+    },
+    {
+        "questionNumber": 26,
+        "question": "After defeating a Blacklist boss in NFS Most Wanted (2005), how many reward markers can you choose from?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+        ],
+        "answer": "2"
+    },
+    {
+        "questionNumber": 27,
+        "question": "What is the most coveted reward hidden among the Mystery Markers after beating a Blacklist rival?",
+        "options": [
+            "Extra Cash",
+            "Pink Slip to the rival's car",
+            "Get Out of Jail Free Card",
+            "Impound Strike Removal"
+        ],
+        "answer": "Pink Slip to the rival's car"
+    },
+    {
+        "questionNumber": 28,
+        "question": "How many Impound Strikes does a car have by default before it is permanently confiscated by the police?",
+        "options": [
+            "1",
+            "3",
+            "5",
+            "10"
+        ],
+        "answer": "3"
+    },
+    {
+        "questionNumber": 29,
+        "question": "Which Blacklist #10 racer drives a Porsche Cayman S and has a fiery personality?",
+        "options": [
+            "Izzy",
+            "Baron (Karl Smit)",
+            "Jewels",
+            "Jade"
+        ],
+        "answer": "Baron (Karl Smit)"
+    },
+    {
+        "questionNumber": 30,
+        "question": "Which Blacklist #6 racer drives a Lamborghini Gallardo?",
+        "options": [
+            "Ming (Hector Domingo)",
+            "Webster (Wes Allen)",
+            "JV (Joe Vega)",
+            "Earl (Eugene James)"
+        ],
+        "answer": "Ming (Hector Domingo)"
+    },
+    {
+        "questionNumber": 31,
+        "question": "Which Blacklist #9 racer is famous for intense rubber-banding AI in his Mitsubishi Lancer Evolution VIII?",
+        "options": [
+            "Vic",
+            "Earl",
+            "Taz",
+            "Big Lou"
+        ],
+        "answer": "Earl"
+    },
+    {
+        "questionNumber": 32,
+        "question": "What are the three districts of Rockport City in NFS Most Wanted (2005)?",
+        "options": [
+            "Rosewood, Camden Beach, and Downtown Rockport",
+            "Bayview, Beacon Hill, and Coal Harbor",
+            "Silverton, Fortuna, and Kempton",
+            "Palm City, Port Murphy, and Eden Shores"
+        ],
+        "answer": "Rosewood, Camden Beach, and Downtown Rockport"
+    },
+    {
+        "questionNumber": 33,
+        "question": "Which famous song by Styles of Beyond is heavily featured in the NFS Most Wanted (2005) soundtrack?",
+        "options": [
+            "\"Riders on the Storm\"",
+            "\"Nine Thou (Superstars Remix)\"",
+            "\"Get Low\"",
+            "\"Black Betty\""
+        ],
+        "answer": "\"Nine Thou (Superstars Remix)\""
+    },
+    {
+        "questionNumber": 34,
+        "question": "In NFS Most Wanted (2012), what points are earned to climb the Most Wanted list?",
+        "options": [
+            "Bounty",
+            "Speed Points (SP)",
+            "Reputation (REP)",
+            "Respect Points"
+        ],
+        "answer": "Speed Points (SP)"
+    },
+    {
+        "questionNumber": 35,
+        "question": "How many Most Wanted racers are on the list in Need for Speed: Most Wanted (2012)?",
+        "options": [
+            "10",
+            "12",
+            "15",
+            "20"
+        ],
+        "answer": "10"
+    },
+    {
+        "questionNumber": 36,
+        "question": "What is the #1 Most Wanted car in Need for Speed: Most Wanted (2012)?",
+        "options": [
+            "Bugatti Veyron Super Sport",
+            "Koenigsegg Agera R",
+            "Pagani Huayra",
+            "Hennessey Venom GT"
+        ],
+        "answer": "Koenigsegg Agera R"
+    },
+    {
+        "questionNumber": 37,
+        "question": "In NFS Most Wanted (2012), how do you claim a Most Wanted rival's car after beating them in a race?",
+        "options": [
+            "Win a second coin-flip mini-game",
+            "Shut them down (takedown) in free roam after the race",
+            "Pay cash at an EasyDrive menu",
+            "Escape a Heat 6 pursuit"
+        ],
+        "answer": "Shut them down (takedown) in free roam after the race"
+    },
+    {
+        "questionNumber": 38,
+        "question": "What is the name of the quick-access menu in NFS Most Wanted (2012) used to switch cars, equip mods, and start races on the fly?",
+        "options": [
+            "SpeedWall",
+            "EasyDrive",
+            "Autolog",
+            "GPS Hub"
+        ],
+        "answer": "EasyDrive"
+    },
+    {
+        "questionNumber": 39,
+        "question": "Which social competition feature tracks friends' high scores, jump distances, and speed camera records in NFS Most Wanted (2012)?",
+        "options": [
+            "CarClub",
+            "Autolog",
+            "Blacklist Net",
+            "SpeedLink"
+        ],
+        "answer": "Autolog"
+    },
+    {
+        "questionNumber": 40,
+        "question": "How do you repair damage and refill nitrous instantly in NFS Most Wanted (2012)?",
+        "options": [
+            "Use a Speedbreaker",
+            "Drive through a Bodyshop (gas station/repair shop)",
+            "Open the map menu",
+            "Win a drift event"
+        ],
+        "answer": "Drive through a Bodyshop (gas station/repair shop)"
+    }
+]

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Questionaire - Results</title>
+        <link rel="stylesheet" href="Questionaire.css">
+    </head>
+    <body>
+        <div class="background">
+            <svg width="100%" height="100%">
+                <rect width="100%" height="100%" fill="rgb(62, 68, 150)" />
+                <path width="" height="" d="" fill="blue"/>
+            </svg>
+        </div>
+        <div class="vertical-align">
+            <!-- Results card: shown first -->
+            <div id="summary" class="container summary">
+                <p id="scoreText" class="score-text">Scoring...</p>
+                <div class="navigation-buttons">
+                    <button id="questionsBtn" type="button" class="continue-btn">Questions</button>
+                    <button id="okayBtn" type="button" class="continue-btn">Okay</button>
+                </div>
+            </div>
+
+            <!-- Question review: hidden until "Questions" is pressed -->
+            <div id="test" class="test" style="display: none">
+                <div class="container">
+                    <div>
+                        <p class="text">Welcome to my Questionaire!</p>
+    
+                        <form>
+                            <p id="questionText" class="text">What does the MXM stand for and what round does it fire?</p>
+    
+                            <input type="radio" required id="optA" name="options" value="a"/><label id="labelA" for="optA" class="label">Marksman Rifle, 6.5mm NATO Round</label>
+                            <br>
+                            <input type="radio" required id="optB" name="options" value="b"/><label id="labelB" for="optB" class="label">Multi Xtreme-purpose Rifle, 5.56mm NATO Round</label>
+                            <br>
+                            <input type="radio" required id="optC" name="options" value="c"/><label id="labelC" for="optC" class="label">Man's Xtreme Machinegun, 7.62mm NATO Round</label>
+                            <br>
+                            <input type="radio" required id="optD" name="options" value="d"/><label id="labelD" for="optD" class="label">This is a CSAT Rifle, 6.5mm NATO Round</label>
+    
+                            <div class="navigation-buttons">
+                                <button id="prevBtn" type="button" class="continue-btn">Previous</button>
+                                <button id="resultsBtn" type="button" class="continue-btn">Results</button>
+                                <button id="nextBtn" type="button" class="continue-btn">Next</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="directives">
+                    <button id="btn1" class="Question-Directive-Button-Current">1</button>
+                    <button id="btn2" class="Question-Directive-Button">2</button>
+                    <button id="btn3" class="Question-Directive-Button">3</button>
+                    <button id="btn4" class="Question-Directive-Button">4</button>
+                    <button id="btn5" class="Question-Directive-Button">5</button>
+                    <button id="btn6" class="Question-Directive-Button">6</button>
+                    <button id="btn7" class="Question-Directive-Button">7</button>
+                    <button id="btn8" class="Question-Directive-Button">8</button>
+                    <button id="btn9" class="Question-Directive-Button">9</button>
+                    <button id="btn10" class="Question-Directive-Button">10</button>
+                    <button id="btn11" class="Question-Directive-Button">11</button>
+                    <button id="btn12" class="Question-Directive-Button">12</button>
+                    <button id="btn13" class="Question-Directive-Button">13</button>
+                    <button id="btn14" class="Question-Directive-Button">14</button>
+                    <button id="btn15" class="Question-Directive-Button">15</button>
+                    <button id="btn16" class="Question-Directive-Button">16</button>
+                    <button id="btn17" class="Question-Directive-Button" type="button">17</button>
+                    <button id="btn18" class="Question-Directive-Button" type="button">18</button>
+                    <button id="btn19" class="Question-Directive-Button" type="button">19</button>
+                    <button id="btn20" class="Question-Directive-Button" type="button">20</button>
+                    <button id="btn21" class="Question-Directive-Button" type="button">21</button>
+                    <button id="btn22" class="Question-Directive-Button" type="button">22</button>
+                    <button id="btn23" class="Question-Directive-Button" type="button">23</button>
+                    <button id="btn24" class="Question-Directive-Button" type="button">24</button>
+                    <button id="btn25" class="Question-Directive-Button" type="button">25</button>
+                    <button id="btn26" class="Question-Directive-Button" type="button">26</button>
+                    <button id="btn27" class="Question-Directive-Button" type="button">27</button>
+                    <button id="btn28" class="Question-Directive-Button" type="button">28</button>
+                    <button id="btn29" class="Question-Directive-Button" type="button">29</button>
+                    <button id="btn30" class="Question-Directive-Button" type="button">30</button>
+                    <button id="btn31" class="Question-Directive-Button" type="button">31</button>
+                    <button id="btn32" class="Question-Directive-Button" type="button">32</button>
+                    <button id="btn33" class="Question-Directive-Button" type="button">33</button>
+                    <button id="btn34" class="Question-Directive-Button" type="button">34</button>
+                    <button id="btn35" class="Question-Directive-Button" type="button">35</button>
+                    <button id="btn36" class="Question-Directive-Button" type="button">36</button>
+                    <button id="btn37" class="Question-Directive-Button" type="button">37</button>
+                    <button id="btn38" class="Question-Directive-Button" type="button">38</button>
+                    <button id="btn39" class="Question-Directive-Button" type="button">39</button>
+                    <button id="btn40" class="Question-Directive-Button" type="button">40</button>
+                </div>
+            </div>
+        </div>
+        
+        <script src="Questionaire - Results.js">
+        </script>
+    </body>
+</html>

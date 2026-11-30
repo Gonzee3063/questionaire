@@ -1,0 +1,376 @@
+[{
+        "questionNumber": 1,
+        "question": "What does the MXM stand for and what ammunition does it fire?",
+        "options": [
+            "MX Marksman Rifle, 6.5mm Caseless NATO",
+            "Multi Xtreme-purpose Rifle, 5.56mm NATO",
+            "Man's Xtreme Machinegun, 7.62mm NATO",
+            "CSAT Katiba Rifle, 6.5 Caseless"
+        ],
+        "answer": "MX Marksman Rifle, 6.5mm Caseless NATO"
+    },
+    {
+        "questionNumber": 2,
+        "question": "Which faction primarily operates the MX rifle family?",
+        "options": ["CSAT", "NATO", "AAF", "FIA"],
+        "answer": "NATO"
+    },
+    {
+        "questionNumber": 3,
+        "question": "What does NATO stand for?",
+        "options": [
+            "North Atlantic Treaty Organization",
+            "Northern Armed Tactical Organization",
+            "National Alliance Tactical Operations",
+            "North American Tactical Organization"
+        ],
+        "answer": "North Atlantic Treaty Organization"
+    },
+    {
+        "questionNumber": 4,
+        "question": "What does CSAT stand for?",
+        "options": [
+            "Canton Protocol Strategic Alliance",
+            "Central Security Alliance Treaty",
+            "Coalition of Southern Asian Territories",
+            "Central Strategic Armed Troops"
+        ],
+        "answer": "Canton Protocol Strategic Alliance"
+    },
+    {
+        "questionNumber": 5,
+        "question": "Which island is the setting of the main Arma 3 campaign?",
+        "options": ["Altis", "Stratis", "Tanoa", "Malden"],
+        "answer": "Altis"
+    },
+    {
+        "questionNumber":6,
+        "question": "Which island serves as the setting for the opening campaign missions?",
+        "options": ["Malden", "Stratis", "Tanoa", "Livonia"],
+        "answer": "Stratis"
+    },
+    {
+        "questionNumber":7,
+        "question": "Who is the protagonist of the East Wind campaign?",
+        "options": [
+            "David Armstrong",
+            "Ben Kerry",
+            "James Miller",
+            "Scott Miller"
+        ],
+        "answer": "Ben Kerry"
+    },
+    {
+        "questionNumber":8,
+        "question": "Which faction is native to Altis?",
+        "options": ["NATO", "CSAT", "Altis Armed Forces", "Livonian Defense Force"],
+        "answer": "Altis Armed Forces"
+    },
+    {
+        "questionNumber":9,
+        "question": "What is the standard rifle used by CSAT forces?",
+        "options": ["MX", "Katiba", "TRG-21", "Mk20"],
+        "answer": "Katiba"
+    },
+    {
+        "questionNumber":10,
+        "question": "Which ammunition does the Katiba use?",
+        "options": [
+            "5.56 x 45mm NATO",
+            "7.62 x 51mm NATO",
+            "6.5 x 39mm Caseless",
+            "9 x 21mm"
+        ],
+        "answer": "6.5 x 39mm Caseless"
+    },
+    {
+        "questionNumber":11,
+        "question": "Which rifle is commonly associated with the AAF?",
+        "options": ["TRG-21", "Katiba", "MX", "SPAR-16"],
+        "answer": "TRG-21"
+    },
+    {
+        "questionNumber":12,
+        "question": "What is the purpose of the MX 3GL variant?",
+        "options": [
+            "Long-range sniping",
+            "Under-barrel grenade launching",
+            "Anti-tank combat",
+            "Close-range breaching"
+        ],
+        "answer": "Under-barrel grenade launching"
+    },
+    {
+        "questionNumber":13,
+        "question": "Which weapon is designed for anti-materiel and long-range precision shooting?",
+        "options": ["GM6 Lynx", "MXC", "Katiba", "SDAR"],
+        "answer": "GM6 Lynx"
+    },
+    {
+        "questionNumber":14,
+        "question": "What calibre does the GM6 Lynx use?",
+        "options": [
+            "12.7 x 99mm NATO",
+            "9 x 21mm",
+            "6.5 x 39mm Caseless",
+            "5.56 x 45mm NATO"
+        ],
+        "answer": "12.7 x 99mm NATO"
+    },
+    {
+        "questionNumber":15,
+        "question": "Which weapon is a dedicated light machine gun?",
+        "options": ["MX SW", "MXM", "TRG-20", "SPAR-16S"],
+        "answer": "MX SW"
+    },
+    {
+        "questionNumber":16,
+        "question": "Which weapon is designed to fire underwater?",
+        "options": ["SDAR", "MXM", "Katiba", "Mk18 ABR"],
+        "answer": "SDAR"
+    },
+    {
+        "questionNumber":17,
+        "question": "What is the primary purpose of tracer ammunition?",
+        "options": [
+            "Increase armour penetration",
+            "Make the projectile's trajectory visible",
+            "Eliminate recoil",
+            "Increase magazine capacity"
+        ],
+        "answer": "Make the projectile's trajectory visible"
+    },
+    {
+        "questionNumber":18,
+        "question": "Which device detects incoming missile guidance systems?",
+        "options": [
+            "Radar Warning Receiver",
+            "Night Vision Goggles",
+            "Rangefinder",
+            "GPS Receiver"
+        ],
+        "answer": "Radar Warning Receiver"
+    },
+    {
+        "questionNumber":19,
+        "question": "What does AT stand for in military weapon terminology?",
+        "options": [
+            "Anti-Tank",
+            "Advanced Targeting",
+            "Automatic Tracking",
+            "Airborne Tactical"
+        ],
+        "answer": "Anti-Tank"
+    },
+    {
+        "questionNumber":20,
+        "question": "Which launcher is commonly used by NATO infantry against armoured vehicles?",
+        "options": ["Titan MPRL", "RPG-42 Alamut", "PCML", "MRAWS"],
+        "answer": "PCML"
+    },
+    {
+        "questionNumber":21,
+        "question": "What is the main purpose of smoke grenades?",
+        "options": [
+            "Destroy armoured vehicles",
+            "Create visual concealment",
+            "Detect enemy radar",
+            "Increase explosive damage"
+        ],
+        "answer": "Create visual concealment"
+    },
+    {
+        "questionNumber":22,
+        "question": "Which vehicle is NATO's main battle tank in the base game?",
+        "options": [
+            "T-100 Varsuk",
+            "M2A1 Slammer",
+            "T-140 Angara",
+            "FV-720 Mora"
+        ],
+        "answer": "M2A1 Slammer"
+    },
+    {
+        "questionNumber":23,
+        "question": "Which vehicle is the CSAT main battle tank?",
+        "options": [
+            "M2A1 Slammer",
+            "AMV-7 Marshall",
+            "T-100 Varsuk",
+            "CRV-6e Bobcat"
+        ],
+        "answer": "T-100 Varsuk"
+    },
+    {
+        "questionNumber":24,
+        "question": "What type of vehicle is the FV-720 Mora?",
+        "options": [
+            "Main battle tank",
+            "Infantry fighting vehicle",
+            "Armoured recovery vehicle",
+            "Self-propelled artillery"
+        ],
+        "answer": "Infantry fighting vehicle"
+    },
+    {
+        "questionNumber":25,
+        "question": "Which NATO vehicle is designed for troop transport and amphibious operations?",
+        "options": [
+            "AMV-7 Marshall",
+            "M2A1 Slammer",
+            "Hunter",
+            "Huron"
+        ],
+        "answer": "AMV-7 Marshall"
+    },
+    {
+        "questionNumber":26,
+        "question": "What is the primary role of the Hunter vehicle?",
+        "options": [
+            "Main battle tank",
+            "Armoured personnel carrier / protected patrol vehicle",
+            "Fighter aircraft",
+            "Self-propelled artillery"
+        ],
+        "answer": "Armoured personnel carrier / protected patrol vehicle"
+    },
+    {
+        "questionNumber":27,
+        "question": "Which aircraft is the A-164 Wipeout?",
+        "options": [
+            "Attack aircraft",
+            "Transport aircraft",
+            "Fighter interceptor",
+            "Reconnaissance helicopter"
+        ],
+        "answer": "Attack aircraft"
+    },
+    {
+        "questionNumber":28,
+        "question": "What is the primary role of the F/A-181 Black Wasp II?",
+        "options": [
+            "Heavy transport",
+            "Multirole fighter",
+            "Close air support helicopter",
+            "Maritime patrol"
+        ],
+        "answer": "Multirole fighter"
+    },
+    {
+        "questionNumber":29,
+        "question": "Which aircraft is the CSAT counterpart to the NATO Black Wasp II?",
+        "options": [
+            "To-199 Neophron",
+            "To-201 Shikra",
+            "Mi-48 Kajman",
+            "Y-32 Xi'an"
+        ],
+        "answer": "To-201 Shikra"
+    },
+    {
+        "questionNumber":30,
+        "question": "Which helicopter is known as the Blackfoot?",
+        "options": [
+            "AH-9 Pawnee",
+            "AH-99 Blackfoot",
+            "CH-49 Mohawk",
+            "UH-80 Ghost Hawk"
+        ],
+        "answer": "AH-99 Blackfoot"
+    },
+    {
+        "questionNumber":31,
+        "question": "Which helicopter is primarily used for heavy transport by NATO?",
+        "options": [
+            "AH-9 Pawnee",
+            "AH-99 Blackfoot",
+            "CH-49 Mohawk",
+            "Mi-48 Kajman"
+        ],
+        "answer": "CH-49 Mohawk"
+    },
+    {
+        "questionNumber":32,
+        "question": "What is the purpose of flares?",
+        "options": [
+            "Confuse incoming infrared-guided missiles",
+            "Improve radar resolution",
+            "Increase aircraft speed",
+            "Guide air-to-ground missiles"
+        ],
+        "answer": "Confuse incoming infrared-guided missiles"
+    },
+    {
+        "questionNumber":33,
+        "question": "What does CAS stand for?",
+        "options": [
+            "Close Air Support",
+            "Combat Aviation System",
+            "Coordinated Assault Strategy",
+            "Counter-Air Surveillance"
+        ],
+        "answer": "Close Air Support"
+    },
+    {
+        "questionNumber":34,
+        "question": "What does UAV stand for?",
+        "options": [
+            "Unmanned Aerial Vehicle",
+            "Universal Attack Vehicle",
+            "Unrestricted Aviation Vessel",
+            "Unarmed Assault Vehicle"
+        ],
+        "answer": "Unmanned Aerial Vehicle"
+    },
+    {
+        "questionNumber":35,
+        "question": "Which UAV is commonly used by NATO for reconnaissance?",
+        "options": [
+            "AR-2 Darter",
+            "MQ-12 Falcon",
+            "UCAV Sentinel",
+            "Y-32 Xi'an"
+        ],
+        "answer": "AR-2 Darter"
+    },
+    {
+        "questionNumber":36,
+        "question": "What is the main purpose of a laser designator?",
+        "options": [
+            "Illuminate targets for compatible guided weapons",
+            "Jam enemy communications",
+            "Detect underwater mines",
+            "Increase rifle accuracy"
+        ],
+        "answer": "Illuminate targets for compatible guided weapons"
+    },
+    {
+        "questionNumber":37,
+        "question": "Which DLC introduced the tropical island of Tanoa?",
+        "options": ["Apex", "Laws of War", "Contact", "Jets"],
+        "answer": "Apex"
+    },
+    {
+        "questionNumber":38,
+        "question": "Which DLC introduced the Livonian Defense Force?",
+        "options": ["Apex", "Contact", "Marksmen", "Helicopters"],
+        "answer": "Contact"
+    },
+    {
+        "questionNumber":39,
+        "question": "Which DLC introduced underwater combat content?",
+        "options": ["Laws of War", "Apex", "Jets", "Marksmen"],
+        "answer": "Apex"
+    },
+    {
+        "questionNumber":40,
+        "question": "What is the purpose of contour lines on a topographic map?",
+        "options": [
+            "Indicate elevation and terrain shape",
+            "Display ammunition locations",
+            "Show radio frequencies",
+            "Identify vehicle armour thickness"
+        ],
+        "answer": "Indicate elevation and terrain shape"
+    }
+]

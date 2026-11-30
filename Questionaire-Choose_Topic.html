@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Questionaire - Choose Topic</title>
+        <link rel="stylesheet" href="Questionaire.css">
+    </head>
+    <body>
+        <div class="background">
+            <svg width="100%" height="100%">
+                <rect width="100%" height="100%" fill="blue" />
+            </svg>
+        </div>
+        <div class="vertical-align">
+            <div class="container">
+                <p>Welcome to my Questionaire!</p>
+                <form>
+                    <p class="choose-text">Choose a topic:</p>
+
+                    <!-- value = the topic's question file; leave it empty and add "disabled" until the file exists -->
+                    <input type="radio" id="topic1" name="topic" value="War Thunder.json" data-name="War Thunder"/><label for="topic1" class="label">War Thunder</label>
+                    <br>
+                    <input type="radio" id="topic2" name="topic" value="Need For Speed Most Wanted.json" data-name="Need For Speed: Most Wanted"/><label for="topic2" class="label">Need For Speed: Most Wanted</label>
+                    <br>
+                    <input type="radio" id="topic3" name="topic" value="Minecraft.json" data-name="Minecraft"/><label for="topic3" class="label">Minecraft (Pre-1.18)</label>
+                    <br>
+                    <input type="radio" id="topic4" name="topic" value="Questionaire.json" data-name="Arma 3"/><label for="topic4" class="label">Arma 3</label>
+                    <br>
+
+                    <p id="topicError" class="error-text"></p>
+
+                    <div class="navigation-buttons nav-end">
+                        <button id="continueBtn" type="button" class="continue-btn">Continue</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <script src="Questionaire - Choose Topic.js"></script>
+    </body>
+</html>

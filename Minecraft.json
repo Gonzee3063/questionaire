@@ -1,0 +1,442 @@
+[
+    {
+        "questionNumber": 1,
+        "question": "Before the 1.18 Caves & Cliffs Part II update, what was the build height limit (Y-level) in the Overworld?",
+        "options": [
+            "Y = 128",
+            "Y = 256",
+            "Y = 320",
+            "Y = 512"
+        ],
+        "answer": "Y = 256"
+    },
+    {
+        "questionNumber": 2,
+        "question": "Prior to 1.18, what was the lowest Y-level where Bedrock could generate in the Overworld?",
+        "options": [
+            "Y = -64",
+            "Y = -1",
+            "Y = 0",
+            "Y = 5"
+        ],
+        "answer": "Y = 0"
+    },
+    {
+        "questionNumber": 3,
+        "question": "Which Y-level was universally known as the optimal strip-mining height for Diamonds before 1.18?",
+        "options": [
+            "Y = 5",
+            "Y = 11",
+            "Y = 16",
+            "Y = 22"
+        ],
+        "answer": "Y = 11"
+    },
+    {
+        "questionNumber": 4,
+        "question": "In Minecraft 1.17 (Caves & Cliffs Part I), which passive aquatic mob was introduced and could play dead when attacked?",
+        "options": [
+            "Glow Squid",
+            "Dolphin",
+            "Axolotl",
+            "Turtle"
+        ],
+        "answer": "Axolotl"
+    },
+    {
+        "questionNumber": 5,
+        "question": "Which update overhauled the Nether with new biomes like Crimson Forests, Soul Sand Valleys, and Bastion Remnants?",
+        "options": [
+            "1.14 (Village & Pillage)",
+            "1.15 (Buzzy Bees)",
+            "1.16 (Nether Update)",
+            "1.17 (Caves & Cliffs Part I)"
+        ],
+        "answer": "1.16 (Nether Update)"
+    },
+    {
+        "questionNumber": 6,
+        "question": "Before 1.18 changed hostile mob spawning rules, what light level or below allowed hostile mobs to spawn?",
+        "options": [
+            "Light level 0",
+            "Light level 4",
+            "Light level 7",
+            "Light level 11"
+        ],
+        "answer": "Light level 7"
+    },
+    {
+        "questionNumber": 7,
+        "question": "Which ore, introduced in 1.17, drops raw copper and oxidizes over time when crafted into blocks?",
+        "options": [
+            "Tin Ore",
+            "Copper Ore",
+            "Bronze Ore",
+            "Amethyst Ore"
+        ],
+        "answer": "Copper Ore"
+    },
+    {
+        "questionNumber": 8,
+        "question": "What item was required to breed Piglins' rivals, the Hoglins, after their introduction in 1.16?",
+        "options": [
+            "Warped Fungus",
+            "Crimson Fungus",
+            "Golden Carrots",
+            "Magma Cream"
+        ],
+        "answer": "Crimson Fungus"
+    },
+    {
+        "questionNumber": 9,
+        "question": "Which structure was added in the 1.14 Village & Pillage update and spawns near villages?",
+        "options": [
+            "Woodland Mansion",
+            "Pillager Outpost",
+            "Ocean Monument",
+            "Ruined Portal"
+        ],
+        "answer": "Pillager Outpost"
+    },
+    {
+        "questionNumber": 10,
+        "question": "Before 1.18's terrain generation overhaul, what determined a biome's placement most directly?",
+        "options": [
+            "Continentalness and Erosion maps",
+            "Temperature and Humidity values",
+            "Deep Dark proximity",
+            "World spawn coordinates"
+        ],
+        "answer": "Temperature and Humidity values"
+    },
+    {
+        "questionNumber": 11,
+        "question": "Which block introduced in 1.17 could be harvested with Silk Touch to create wireless redstone signals via vibrations?",
+        "options": [
+            "Observer",
+            "Sculk Sensor",
+            "Target Block",
+            "Lightning Rod"
+        ],
+        "answer": "Sculk Sensor"
+    },
+    {
+        "questionNumber": 12,
+        "question": "What material was added in 1.16 that is stronger than Diamond and floats in lava?",
+        "options": [
+            "Obsidian",
+            "Netherite",
+            "Enderite",
+            "Ancient Debris"
+        ],
+        "answer": "Netherite"
+    },
+    {
+        "questionNumber": 13,
+        "question": "Which Minecraft update introduced swimming animations, shipwrecks, and tridents?",
+        "options": [
+            "1.12 (World of Color)",
+            "1.13 (Update Aquatic)",
+            "1.14 (Village & Pillage)",
+            "1.15 (Buzzy Bees)"
+        ],
+        "answer": "1.13 (Update Aquatic)"
+    },
+    {
+        "questionNumber": 14,
+        "question": "What Y-level in the Nether was best for mining Ancient Debris in 1.16 and 1.17?",
+        "options": [
+            "Y = 5",
+            "Y = 15",
+            "Y = 32",
+            "Y = 64"
+        ],
+        "answer": "Y = 15"
+    },
+    {
+        "questionNumber": 15,
+        "question": "Before 1.17 replaced single-item ore drops for Iron and Gold, what did mining Iron Ore with an unenchanted pickaxe drop?",
+        "options": [
+            "Raw Iron",
+            "Iron Ore block",
+            "Iron Nuggets",
+            "Iron Ingots"
+        ],
+        "answer": "Iron Ore block"
+    },
+    {
+        "questionNumber": 16,
+        "question": "Which neutral mob was added in 1.17 that spawns in mountain biomes and can ram players off cliffs?",
+        "options": [
+            "Llama",
+            "Goat",
+            "Polar Bear",
+            "Ravager"
+        ],
+        "answer": "Goat"
+    },
+    {
+        "questionNumber": 17,
+        "question": "What item introduced in 1.17 allows players to zoom in on distant objects?",
+        "options": [
+            "Binoculars",
+            "Spyglass",
+            "Telescope",
+            "Amethyst Lens"
+        ],
+        "answer": "Spyglass"
+    },
+    {
+        "questionNumber": 18,
+        "question": "Which 1.17 block causes entities to sink into it and take freezing damage if they aren't wearing leather boots?",
+        "options": [
+            "Soul Sand",
+            "Powder Snow",
+            "Packed Ice",
+            "Quicksand"
+        ],
+        "answer": "Powder Snow"
+    },
+    {
+        "questionNumber": 19,
+        "question": "Before 1.18, what was the sea level in standard Overworld generation?",
+        "options": [
+            "Y = 50",
+            "Y = 63",
+            "Y = 70",
+            "Y = 80"
+        ],
+        "answer": "Y = 63"
+    },
+    {
+        "questionNumber": 20,
+        "question": "Which update introduced Bees, Honey Blocks, and Beehives?",
+        "options": [
+            "1.13",
+            "1.14",
+            "1.15",
+            "1.16"
+        ],
+        "answer": "1.15"
+    },
+    {
+        "questionNumber": 21,
+        "question": "What type of stone was added in 1.17 exclusively below Y = 16 before 1.18 expanded the world downward?",
+        "options": [
+            "Andesite",
+            "Deepslate (originally Grimstone in snapshots)",
+            "Blackstone",
+            "Basalt"
+        ],
+        "answer": "Deepslate (originally Grimstone in snapshots)"
+    },
+    {
+        "questionNumber": 22,
+        "question": "Which structure introduced in 1.16 contains Piglin Brutes and Gilded Blackstone?",
+        "options": [
+            "Nether Fortress",
+            "Bastion Remnant",
+            "End City",
+            "Desert Temple"
+        ],
+        "answer": "Bastion Remnant"
+    },
+    {
+        "questionNumber": 23,
+        "question": "What happens if you try to sleep in a bed in the Nether or The End?",
+        "options": [
+            "You wake up at world spawn",
+            "The bed explodes",
+            "Nothing happens",
+            "Phantoms spawn immediately"
+        ],
+        "answer": "The bed explodes"
+    },
+    {
+        "questionNumber": 24,
+        "question": "Which item crafted from Phantom Membranes is used to brew Slow Falling potions and repair Elytra?",
+        "options": [
+            "Phantom Scale",
+            "Phantom Membrane",
+            "Ghost Tear",
+            "Shulker Shell"
+        ],
+        "answer": "Phantom Membrane"
+    },
+    {
+        "questionNumber": 25,
+        "question": "Which enchantment introduced in 1.16 allows players to walk faster on Soul Sand and Soul Soil?",
+        "options": [
+            "Depth Strider",
+            "Soul Speed",
+            "Frost Walker",
+            "Swift Sneak"
+        ],
+        "answer": "Soul Speed"
+    },
+    {
+        "questionNumber": 26,
+        "question": "What mob was added in 1.16 that can be ridden across lava lakes using a Warped Fungus on a Stick?",
+        "options": [
+            "Ghast",
+            "Strider",
+            "Magma Cube",
+            "Blaze"
+        ],
+        "answer": "Strider"
+    },
+    {
+        "questionNumber": 27,
+        "question": "Before 1.18, what was the maximum height limit for building in the Nether without glitches?",
+        "options": [
+            "Y = 64",
+            "Y = 128",
+            "Y = 256",
+            "Y = 320"
+        ],
+        "answer": "Y = 128"
+    },
+    {
+        "questionNumber": 28,
+        "question": "Which block added in 1.16 allows players to set their respawn point inside the Nether?",
+        "options": [
+            "Lodestone",
+            "Respawn Anchor",
+            "Crying Obsidian",
+            "Soul Campfire"
+        ],
+        "answer": "Respawn Anchor"
+    },
+    {
+        "questionNumber": 29,
+        "question": "What is the name of the geode crystal added in 1.17 that makes chime sounds when walked on?",
+        "options": [
+            "Quartz",
+            "Amethyst",
+            "Emerald",
+            "Prismarine"
+        ],
+        "answer": "Amethyst"
+    },
+    {
+        "questionNumber": 30,
+        "question": "Which update completely revamped Villager professions, trading UI, and added Raid mechanics?",
+        "options": [
+            "1.12",
+            "1.13",
+            "1.14",
+            "1.15"
+        ],
+        "answer": "1.14"
+    },
+    {
+        "questionNumber": 31,
+        "question": "What item is used to barter with adult Piglins in the Nether?",
+        "options": [
+            "Emeralds",
+            "Gold Ingots",
+            "Diamonds",
+            "Nether Quartz"
+        ],
+        "answer": "Gold Ingots"
+    },
+    {
+        "questionNumber": 32,
+        "question": "Which boss mob is summoned using four Soul Sand/Soul Soil blocks and three Wither Skeleton Skulls?",
+        "options": [
+            "Ender Dragon",
+            "The Wither",
+            "Elder Guardian",
+            "Ravager"
+        ],
+        "answer": "The Wither"
+    },
+    {
+        "questionNumber": 33,
+        "question": "What status effect is triggered when a player kills an Illager Captain carrying an Ominous Banner?",
+        "options": [
+            "Hero of the Village",
+            "Bad Omen",
+            "Mining Fatigue",
+            "Weakness"
+        ],
+        "answer": "Bad Omen"
+    },
+    {
+        "questionNumber": 34,
+        "question": "Which underground structure contains an End Portal frame and libraries?",
+        "options": [
+            "Mineshaft",
+            "Stronghold",
+            "Dungeon",
+            "Woodland Mansion"
+        ],
+        "answer": "Stronghold"
+    },
+    {
+        "questionNumber": 35,
+        "question": "In 1.17, what item dropped by Glow Squids can be applied to Signs to make the text illuminate?",
+        "options": [
+            "Glowstone Dust",
+            "Glow Ink Sac",
+            "Prismarine Crystals",
+            "Sea Lantern Shard"
+        ],
+        "answer": "Glow Ink Sac"
+    },
+    {
+        "questionNumber": 36,
+        "question": "Which Redstone component added in 1.14 shoots arrows, fireworks, or potions when powered?",
+        "options": [
+            "Dropper",
+            "Dispenser",
+            "Observer",
+            "Hopper"
+        ],
+        "answer": "Dispenser"
+    },
+    {
+        "questionNumber": 37,
+        "question": "What is required to activate a Conduit underwater?",
+        "options": [
+            "Sea Lanterns",
+            "Prismarine, Dark Prismarine, or Sea Lanterns in a frame",
+            "Kelp blocks",
+            "Sponge blocks"
+        ],
+        "answer": "Prismarine, Dark Prismarine, or Sea Lanterns in a frame"
+    },
+    {
+        "questionNumber": 38,
+        "question": "Which biome, famous for having no hostile mob spawns and Mooshrooms, existed long before 1.18?",
+        "options": [
+            "Badlands",
+            "Mushroom Fields",
+            "Ice Spikes",
+            "Bamboo Jungle"
+        ],
+        "answer": "Mushroom Fields"
+    },
+    {
+        "questionNumber": 39,
+        "question": "Before 1.18 removed them, what were the \"Modified Jungle Edge\" and \"Snowy Tundra\" examples of?",
+        "options": [
+            "Removed dimensions",
+            "Sub-biomes / biome variants",
+            "Nether sub-regions",
+            "Structure templates"
+        ],
+        "answer": "Sub-biomes / biome variants"
+    },
+    {
+        "questionNumber": 40,
+        "question": "Which item added in 1.16 changes the direction a Compass points to when used on it?",
+        "options": [
+            "Respawn Anchor",
+            "Lodestone",
+            "Beacon",
+            "Enchanting Table"
+        ],
+        "answer": "Lodestone"
+    }
+]
