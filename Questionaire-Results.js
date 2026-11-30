@@ -185,5 +185,5 @@ resultsBtn.addEventListener("click", showResults);
 
 // Okay goes back to choosing a topic
 okayBtn.addEventListener("click", function() {
-    window.location.href = "Questionaire-Choose Topic.html";
+    window.location.href = "Questionaire-Choose-Topic.html";
 });
