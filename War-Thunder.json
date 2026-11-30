@@ -1,0 +1,442 @@
+[
+    {
+        "questionNumber": 1,
+        "question": "Which developer created and publishes War Thunder?",
+        "options": [
+            "Wargaming",
+            "Gaijin Entertainment",
+            "Bohemia Interactive",
+            "Eagle Dynamics"
+        ],
+        "answer": "Gaijin Entertainment"
+    },
+    {
+        "questionNumber": 2,
+        "question": "Which shell type relies on chemical energy rather than kinetic energy, maintaining penetration regardless of distance?",
+        "options": [
+            "APFSDS",
+            "APHE",
+            "HEAT-FS",
+            "APCR"
+        ],
+        "answer": "HEAT-FS"
+    },
+    {
+        "questionNumber": 3,
+        "question": "What does the acronym \"BR\" stand for in War Thunder matchmaking?",
+        "options": [
+            "Battle Rank",
+            "Battle Rating",
+            "Base Readiness",
+            "Brigade Ratio"
+        ],
+        "answer": "Battle Rating"
+    },
+    {
+        "questionNumber": 4,
+        "question": "Which game mode features simplified physics alongside lead indicators for aiming?",
+        "options": [
+            "Realistic Battles",
+            "Simulator Battles",
+            "Arcade Battles",
+            "Enduring Confrontation"
+        ],
+        "answer": "Arcade Battles"
+    },
+    {
+        "questionNumber": 5,
+        "question": "What is the maximum player level achievable on a War Thunder account?",
+        "options": [
+            "50",
+            "75",
+            "100",
+            "150"
+        ],
+        "answer": "100"
+    },
+    {
+        "questionNumber": 6,
+        "question": "What currency is earned primarily through standard battles and used to purchase vehicles and modifications?",
+        "options": [
+            "Golden Eagles",
+            "Silver Lions",
+            "Warbonds",
+            "Research Points"
+        ],
+        "answer": "Silver Lions"
+    },
+    {
+        "questionNumber": 7,
+        "question": "Which legendary Soviet World War II ground-attack aircraft is famously nicknamed the \"Flying Tank\"?",
+        "options": [
+            "Yak-3",
+            "Pe-8",
+            "Il-2 Sturmovik",
+            "La-5FN"
+        ],
+        "answer": "Il-2 Sturmovik"
+    },
+    {
+        "questionNumber": 8,
+        "question": "What happens when a tank's ammunition rack is destroyed by an enemy shell?",
+        "options": [
+            "The tank catches fire slowly",
+            "The tank suffers a catastrophic explosion",
+            "The main gun jams permanently",
+            "The crew becomes stunned for 10 seconds"
+        ],
+        "answer": "The tank suffers a catastrophic explosion"
+    },
+    {
+        "questionNumber": 9,
+        "question": "Which nation was NOT one of the original five playable nations when War Thunder launched?",
+        "options": [
+            "Germany",
+            "Japan",
+            "France",
+            "Great Britain"
+        ],
+        "answer": "France"
+    },
+    {
+        "questionNumber": 10,
+        "question": "What is the primary role of an SPAA vehicle in Ground Battles?",
+        "options": [
+            "Long-range tank sniping",
+            "Scouting enemy positions",
+            "Shooting down enemy aircraft",
+            "Repairing allied tanks"
+        ],
+        "answer": "Shooting down enemy aircraft"
+    },
+    {
+        "questionNumber": 11,
+        "question": "Which radar mode is designed to filter out ground clutter when tracking low-flying targets?",
+        "options": [
+            "Pulse Doppler (PD)",
+            "Infrared Search and Track (IRST)",
+            "Ground Moving Target Indicator (GMTI)",
+            "Terrain Following Radar (TFR)"
+        ],
+        "answer": "Pulse Doppler (PD)"
+    },
+    {
+        "questionNumber": 12,
+        "question": "What is the name of the massive 5,000 kg bomb carried by the Soviet Pe-8 bomber?",
+        "options": [
+            "Grand Slam",
+            "FAB-5000",
+            "Tallboy",
+            "Fritz X"
+        ],
+        "answer": "FAB-5000"
+    },
+    {
+        "questionNumber": 13,
+        "question": "In Air Realistic Battles, what happens if you pull too many positive Gs for an extended period without a trained crew?",
+        "options": [
+            "Your wings rip off immediately",
+            "Your pilot experiences G-LOC (blacks out)",
+            "Your engine stalls",
+            "Your fuel tank leaks"
+        ],
+        "answer": "Your pilot experiences G-LOC (blacks out)"
+    },
+    {
+        "questionNumber": 14,
+        "question": "Which active protection system (APS) is designed to physically intercept incoming ATGMs and rockets?",
+        "options": [
+            "Explosive Reactive Armor (ERA)",
+            "Hard-kill APS",
+            "Soft-kill APS",
+            "Composite Spall Liner"
+        ],
+        "answer": "Hard-kill APS"
+    },
+    {
+        "questionNumber": 15,
+        "question": "What does the \"HESH\" shell type stand for?",
+        "options": [
+            "High-Explosive Sabot Head",
+            "High-Explosive Squash Head",
+            "Heavy-Energy Shrapnel Hit",
+            "High-Efficiency Steel Hardcore"
+        ],
+        "answer": "High-Explosive Squash Head"
+    },
+    {
+        "questionNumber": 16,
+        "question": "Which game mode forces players into the cockpit view and disables mouse-aiming for aircraft?",
+        "options": [
+            "Realistic Battles",
+            "Assault Mode",
+            "Simulator Battles",
+            "Custom Battles"
+        ],
+        "answer": "Simulator Battles"
+    },
+    {
+        "questionNumber": 17,
+        "question": "What happens when an aircraft's fuel tank is set on fire and you dive sharply at high speed?",
+        "options": [
+            "The fire spreads faster to the cockpit",
+            "The airflow can sometimes extinguish the flame",
+            "The wings immediately detach",
+            "The landing gear deploys automatically"
+        ],
+        "answer": "The airflow can sometimes extinguish the flame"
+    },
+    {
+        "questionNumber": 18,
+        "question": "Which countermeasure is used to decoy infrared (heat-seeking) missiles?",
+        "options": [
+            "Chaff",
+            "Flares",
+            "Smoke grenades",
+            "ECM pods"
+        ],
+        "answer": "Flares"
+    },
+    {
+        "questionNumber": 19,
+        "question": "Which countermeasure consists of thin metal strips designed to confuse radar-guided missiles?",
+        "options": [
+            "Flares",
+            "Chaff",
+            "ESS (Engine Smoke System)",
+            "IRCM"
+        ],
+        "answer": "Chaff"
+    },
+    {
+        "questionNumber": 20,
+        "question": "In Ground Battles, what does \"angling\" a box-shaped tank like the Tiger H1 achieve?",
+        "options": [
+            "Increases top speed",
+            "Increases effective armor thickness against incoming shells",
+            "Improves gun reload speed",
+            "Reduces engine noise"
+        ],
+        "answer": "Increases effective armor thickness against incoming shells"
+    },
+    {
+        "questionNumber": 21,
+        "question": "What is the minimum number of crew members required for a tank to remain operational in most Ground Battles?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": "2"
+    },
+    {
+        "questionNumber": 22,
+        "question": "Which Japanese fighter aircraft is famous for its extreme turning agility and lack of armor in early WWII tiers?",
+        "options": [
+            "Ki-84 Hayate",
+            "A6M Zero",
+            "J2M Raiden",
+            "N1K2-J Shiden-Kai"
+        ],
+        "answer": "A6M Zero"
+    },
+    {
+        "questionNumber": 23,
+        "question": "What does \"WEP\" stand for in aircraft throttle controls?",
+        "options": [
+            "Wing Elevation Power",
+            "War Emergency Power",
+            "Weapon Engagement Protocol",
+            "Wind Efficiency Propulsion"
+        ],
+        "answer": "War Emergency Power"
+    },
+    {
+        "questionNumber": 24,
+        "question": "Which modification is essential to unlock first on stock ground vehicles to extinguish fires?",
+        "options": [
+            "Parts",
+            "FPE (Fire Prevention Equipment)",
+            "Horizontal Drive",
+            "Laser Rangefinder"
+        ],
+        "answer": "FPE (Fire Prevention Equipment)"
+    },
+    {
+        "questionNumber": 25,
+        "question": "What is \"Hull Break\" (later replaced by Overpressure) triggered by?",
+        "options": [
+            "Grazing a light vehicle with machine guns",
+            "Hitting a lightly armored vehicle with high-explosive or large-caliber rounds",
+            "Driving over steep terrain",
+            "Firing while moving at top speed"
+        ],
+        "answer": "Hitting a lightly armored vehicle with high-explosive or large-caliber rounds"
+    },
+    {
+        "questionNumber": 26,
+        "question": "Which nation's ground tech tree features the Leopard 2 series of Main Battle Tanks?",
+        "options": [
+            "Sweden",
+            "Germany",
+            "France",
+            "Italy"
+        ],
+        "answer": "Germany"
+    },
+    {
+        "questionNumber": 27,
+        "question": "Which American twin-boom fighter is nicknamed the \"Fork-Tailed Devil\"?",
+        "options": [
+            "P-47 Thunderbolt",
+            "P-51 Mustang",
+            "P-38 Lightning",
+            "F4U Corsair"
+        ],
+        "answer": "P-38 Lightning"
+    },
+    {
+        "questionNumber": 28,
+        "question": "In Naval Battles, what is the primary threat to large battleships from small PT boats?",
+        "options": [
+            "Heavy artillery shells",
+            "Torpedoes",
+            "Depth charges",
+            "Anti-aircraft autocannons"
+        ],
+        "answer": "Torpedoes"
+    },
+    {
+        "questionNumber": 29,
+        "question": "What happens if you land an aircraft at an allied airfield while damaged?",
+        "options": [
+            "You instantly win the match",
+            "Your aircraft repairs and reloads after a short timer",
+            "You earn double Silver Lions",
+            "Your aircraft converts into a bomber"
+        ],
+        "answer": "Your aircraft repairs and reloads after a short timer"
+    },
+    {
+        "questionNumber": 30,
+        "question": "Which British tank shell relies on a solid tungsten/steel dart discarded from a lightweight sleeve?",
+        "options": [
+            "HE",
+            "APDS",
+            "Smoke",
+            "Shrapnel"
+        ],
+        "answer": "APDS"
+    },
+    {
+        "questionNumber": 31,
+        "question": "What is the maximum Battle Rating spread allowed in standard matchmaking?",
+        "options": [
+            "±0.3 BR",
+            "±0.7 BR",
+            "±1.0 BR",
+            "±1.3 BR"
+        ],
+        "answer": "±1.0 BR"
+    },
+    {
+        "questionNumber": 32,
+        "question": "Which feature allows light tanks to mark enemy positions on the minimap for the whole team?",
+        "options": [
+            "Rangefinding",
+            "Active Scouting",
+            "Artillery Strike",
+            "Night Vision"
+        ],
+        "answer": "Active Scouting"
+    },
+    {
+        "questionNumber": 33,
+        "question": "What does \"IRST\" stand for in modern jet fighters and SPAAs?",
+        "options": [
+            "Internal Radar Tracking System",
+            "Infrared Search and Track",
+            "Integrated Rocket Targeting Sensor",
+            "Initial Range Sighting Tool"
+        ],
+        "answer": "Infrared Search and Track"
+    },
+    {
+        "questionNumber": 34,
+        "question": "Which Soviet heavy tank features a massive 152mm howitzer capable of destroying almost anything with HE shells?",
+        "options": [
+            "IS-2",
+            "KV-2",
+            "T-34-85",
+            "BT-7"
+        ],
+        "answer": "KV-2"
+    },
+    {
+        "questionNumber": 35,
+        "question": "What happens when a tank's horizontal turret drive is knocked out?",
+        "options": [
+            "The tank cannot move forward",
+            "The turret cannot rotate left or right",
+            "The gun cannot elevate or depress",
+            "The commander cannot use binoculars"
+        ],
+        "answer": "The turret cannot rotate left or right"
+    },
+    {
+        "questionNumber": 36,
+        "question": "Which consumable item allows a player to respawn in a vehicle they already lost during the same match?",
+        "options": [
+            "Golden Eagle Token",
+            "Universal Backup",
+            "Booster",
+            "Order"
+        ],
+        "answer": "Universal Backup"
+    },
+    {
+        "questionNumber": 37,
+        "question": "What is \"Mach tuck\" or \"compression\" when diving at extremely high speeds in early jets or prop planes?",
+        "options": [
+            "The wings fold upward",
+            "Control surfaces stiffen, making it difficult to pull out of the dive",
+            "The landing gear drops automatically",
+            "The fuel freezes"
+        ],
+        "answer": "Control surfaces stiffen, making it difficult to pull out of the dive"
+    },
+    {
+        "questionNumber": 38,
+        "question": "Which German self-propelled anti-aircraft gun is infamous for its quad 20mm autocannons at low-to-mid tiers?",
+        "options": [
+            "Ostwind",
+            "Wirbelwind",
+            "Kugelblitz",
+            "Gepard"
+        ],
+        "answer": "Wirbelwind"
+    },
+    {
+        "questionNumber": 39,
+        "question": "What does a Laser Warning Receiver (LWR) alert a tank crew to?",
+        "options": [
+            "Incoming artillery fire",
+            "An enemy painting the tank with a laser rangefinder or laser-guided missile",
+            "Low ammunition levels",
+            "Nearby enemy aircraft"
+        ],
+        "answer": "An enemy painting the tank with a laser rangefinder or laser-guided missile"
+    },
+    {
+        "questionNumber": 40,
+        "question": "In Air Battles, what maneuver involves rolling over and pulling down into a dive to reverse direction?",
+        "options": [
+            "Immelmann turn",
+            "Split-S",
+            "Cobra maneuver",
+            "Hammerhead"
+        ],
+        "answer": "Split-S"
+    }
+]
