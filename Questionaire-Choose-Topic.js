@@ -19,7 +19,7 @@ continueBtn.addEventListener("click", function() {
     sessionStorage.removeItem("yourAnswer");
     sessionStorage.removeItem("questions");
 
-    window.location.href = "Questionaire - Test Screen.html";
+    window.location.href = "Questionaire-Test-Screen.html";
 });
 
 // Clear the error as soon as a topic is picked
