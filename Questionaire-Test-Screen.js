@@ -210,5 +210,5 @@ function submit() {
     
     sessionStorage.setItem("yourAnswer", JSON.stringify(yourAnswer));
     sessionStorage.setItem("questions", JSON.stringify(questions));   // the shuffled order, so the letters still match
-    window.location.href = "Questionaire - Results.html";
+    window.location.href = "Questionaire-Results.html";
 };
