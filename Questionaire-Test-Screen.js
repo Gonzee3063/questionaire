@@ -95,13 +95,16 @@ function setQuestion(specifiedQuestion) {
         } 
     }
     
-    if (picked) picked.checked = false; // Uncheck the previously selected option
+    // Uncheck the previously selected option
+    if (picked) picked.checked = false;
     let saved = yourAnswer[specifiedQuestion.questionNumber - 1];
     if (saved) {
         document.querySelector('input[name="options"][value="' + saved[1] + '"]').checked = true;
     }
 
+    // Change the current button's class to "Current"
     document.getElementById("btn" + specifiedQuestion.questionNumber).className = "Question-Directive-Button-Current";
+
 };
 
 function answer(str) {
