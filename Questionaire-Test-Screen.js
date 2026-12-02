@@ -96,11 +96,14 @@ function setQuestion(specifiedQuestion) {
         } 
     }
 
-    // If specified question is last, then display Submit
+    // If specified question is last, then display Submit else display Next
     if (specifiedQuestion.questionNumber === questions.length) {
         // Submit for grading
         nextBtn.style.display = "none";
         submitBtn.style.display = "flex";
+    } else {
+        nextBtn.style.display = "flex";
+        submitBtn.style.display = "none";
     }
     
     // Uncheck the previously selected option
@@ -169,7 +172,6 @@ prevBtn.addEventListener("click", function() {
 });
 
 submitBtn.addEventListener("click", function() {
-    
     if ((yourAnswer.length + 1) >= questions.length) {
         if (overallTimer > 0) {
             let confirmation = confirm("Are you sure you want to submit? You still have time left.");
