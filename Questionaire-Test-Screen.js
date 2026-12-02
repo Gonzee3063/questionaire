@@ -140,9 +140,6 @@ for (let i = 0; i < navigation.length; i++) {
 
         currentQuestion = questions[i];
         setQuestion(currentQuestion);
-
-        nextBtn.style.display = "flex";     // in case you jumped away from Q40
-        submitBtn.style.display = "none";
     });
 }
 
