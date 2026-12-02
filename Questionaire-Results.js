@@ -88,6 +88,15 @@ function setQuestion(specifiedQuestion) {
         correctLabel.classList.add("correct-answer");
     }
 
+    // Display of next or previous buttons
+    if (specifiedQuestion.questionNumber === questions.length) {
+        nextBtn.style.display = "none";
+        prevBtn.style.display = "flex";
+    } else if (specifiedQuestion.questionNumber === 1) {
+        nextBtn.style.display = "flex";
+        prevBtn.style.display = "none";
+    }
+
     document.getElementById("btn" + specifiedQuestion.questionNumber).className = "Question-Directive-Button-Current";
 };
 
