@@ -39,6 +39,7 @@ function shuffle(list) {
     }
 }
 
+// Load the questions from the JSON file
 fetch(topicFile)
     .then(response => response.json())   // turn the file text into an array
     .then(data => {
@@ -94,6 +95,13 @@ function setQuestion(specifiedQuestion) {
             old[0].className = "Question-Directive-Button"; // Change back to unanswered
         } 
     }
+
+    // If specified question is last, then display Submit
+    if (specifiedQuestion.questionNumber === questions.length) {
+        // Submit for grading
+        nextBtn.style.display = "none";
+        submitBtn.style.display = "flex";
+    }
     
     // Uncheck the previously selected option
     if (picked) picked.checked = false;
@@ -145,10 +153,6 @@ nextBtn.addEventListener("click", function() {
     if (currentQuestion.questionNumber < questions.length) {
         currentQuestion = questions[currentQuestion.questionNumber];
         setQuestion(currentQuestion);
-    } else {
-        // Submit for grading
-        nextBtn.style.display = "none";
-        submitBtn.style.display = "flex";
     }
 });
 
@@ -187,12 +191,6 @@ submitBtn.addEventListener("click", function() {
 }); 
 
 function submit() {
-    // answer(document.querySelector('input[name="options"]:checked').value);
-    // let [num, letter] = yourAnswer[i];
-    // let q = questions[num - 1];
-    // if (q.options["abcd".indexOf(letter)] === q.answer) score++;
-    // clearInterval(countdown); // Stop the timer
-
     // AI nonsense, I can understand nothing from here
     clearInterval(countdown); // stop the timer FIRST
 
