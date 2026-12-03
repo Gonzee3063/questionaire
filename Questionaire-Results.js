@@ -92,7 +92,7 @@ function setQuestion(specifiedQuestion) {
     if (specifiedQuestion.questionNumber === questions.length) {
         nextBtn.style.display = "none";
         prevBtn.style.display = "flex";
-    } else if (specifiedQuestion.questionNumber === 1) {
+    } else if (specifiedQuestion.questionNumber === "1") {
         nextBtn.style.display = "flex";
         prevBtn.style.display = "none";
     }
