@@ -92,9 +92,12 @@ function setQuestion(specifiedQuestion) {
     if (specifiedQuestion.questionNumber === questions.length) {
         nextBtn.style.display = "none";
         prevBtn.style.display = "flex";
-    } else if (specifiedQuestion.questionNumber === "1") {
+    } else if (specifiedQuestion.questionNumber === 1) {
         nextBtn.style.display = "flex";
         prevBtn.style.display = "none";
+    }else {
+        nextBtn.style.display = "flex";
+        prevBtn.style.display = "flex";
     }
 
     document.getElementById("btn" + specifiedQuestion.questionNumber).className = "Question-Directive-Button-Current";
